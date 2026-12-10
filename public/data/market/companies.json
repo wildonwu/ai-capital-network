@@ -1,6 +1,6 @@
 {
  "schema": "acn-market-1",
- "generated_at": "2026-12-10T00:40:22.498Z",
+ "generated_at": "2026-12-10T14:52:37.972Z",
  "companies": {
   "Google": {
    "node_id": "Google",
@@ -9,15 +9,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 282.54
+     "date": "2026-12-10",
+     "close": 281.18
     },
-    "prev_close": 284.55,
-    "change_pct": -0.71,
+    "prev_close": 282.54,
+    "change_pct": -0.48,
     "high_52w": 402.62,
     "low_52w": 265.29,
     "history": [
@@ -1024,6 +1024,10 @@
      {
       "date": "2026-12-09",
       "close": 282.54
+     },
+     {
+      "date": "2026-12-10",
+      "close": 281.18
      }
     ]
    },
@@ -1032,7 +1036,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Alphabet Inc. (senior)",
@@ -10073,15 +10077,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 257.55
+     "date": "2026-12-10",
+     "close": 257.6
     },
-    "prev_close": 259.43,
-    "change_pct": -0.72,
+    "prev_close": 257.55,
+    "change_pct": 0.02,
     "high_52w": 284.02,
     "low_52w": 198.79,
     "history": [
@@ -11088,6 +11092,10 @@
      {
       "date": "2026-12-09",
       "close": 257.55
+     },
+     {
+      "date": "2026-12-10",
+      "close": 257.6
      }
     ]
    },
@@ -11096,7 +11104,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Amazon.com, Inc. (senior)",
@@ -21581,15 +21589,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 437.85
+     "date": "2026-12-10",
+     "close": 442.17
     },
-    "prev_close": 418.96,
-    "change_pct": 4.51,
+    "prev_close": 437.85,
+    "change_pct": 0.99,
     "high_52w": 649.42,
     "low_52w": 190.95,
     "history": [
@@ -22596,6 +22604,10 @@
      {
       "date": "2026-12-09",
       "close": 437.85
+     },
+     {
+      "date": "2026-12-10",
+      "close": 442.17
      }
     ]
    },
@@ -22604,7 +22616,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Advanced Micro Devices, Inc. (senior)",
@@ -32855,15 +32867,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 46.44
+     "date": "2026-12-10",
+     "close": 46.57
     },
-    "prev_close": 46.54,
-    "change_pct": -0.21,
+    "prev_close": 46.44,
+    "change_pct": 0.28,
     "high_52w": 64.81,
     "low_52w": 46.44,
     "history": [
@@ -33870,6 +33882,10 @@
      {
       "date": "2026-12-09",
       "close": 46.44
+     },
+     {
+      "date": "2026-12-10",
+      "close": 46.57
      }
     ]
    },
@@ -33878,7 +33894,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Bank of America Corporation (senior)",
@@ -46163,15 +46179,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 316.37
+     "date": "2026-12-10",
+     "close": 345.1
     },
-    "prev_close": 312.04,
-    "change_pct": 1.39,
+    "prev_close": 316.37,
+    "change_pct": 9.08,
     "high_52w": 481.57,
     "low_52w": 291.53,
     "history": [
@@ -47178,6 +47194,10 @@
      {
       "date": "2026-12-09",
       "close": 316.37
+     },
+     {
+      "date": "2026-12-10",
+      "close": 345.1
      }
     ]
    },
@@ -47186,7 +47206,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Broadcom Inc. (senior)",
@@ -56852,15 +56872,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 112.55
+     "date": "2026-12-10",
+     "close": 113.06
     },
-    "prev_close": 113.36,
-    "change_pct": -0.71,
+    "prev_close": 112.55,
+    "change_pct": 0.45,
     "high_52w": 145.67,
     "low_52w": 105.5,
     "history": [
@@ -57867,6 +57887,10 @@
      {
       "date": "2026-12-09",
       "close": 112.55
+     },
+     {
+      "date": "2026-12-10",
+      "close": 113.06
      }
     ]
    },
@@ -57875,7 +57899,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Citigroup Inc. (senior)",
@@ -70880,15 +70904,15 @@
    "curated_at": "2026-11-05",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 46.94
+     "date": "2026-12-10",
+     "close": 46.68
     },
-    "prev_close": 44.87,
-    "change_pct": 4.61,
+    "prev_close": 46.94,
+    "change_pct": -0.55,
     "high_52w": 137.98,
     "low_52w": 39.51,
     "history": [
@@ -71895,12 +71919,16 @@
      {
       "date": "2026-12-09",
       "close": 46.94
+     },
+     {
+      "date": "2026-12-10",
+      "close": 46.68
      }
     ]
    },
    "financials": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "SEC XBRL companyfacts (data.sec.gov)",
     "latest_filing": {
      "form": "10-Q",
@@ -72298,7 +72326,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "CoreWeave, Inc. (senior)",
@@ -83308,15 +83336,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 651.17
+     "date": "2026-12-10",
+     "close": 669.95
     },
-    "prev_close": 660.62,
-    "change_pct": -1.43,
+    "prev_close": 651.17,
+    "change_pct": 2.88,
     "high_52w": 777.59,
     "low_52w": 525.72,
     "history": [
@@ -84323,6 +84351,10 @@
      {
       "date": "2026-12-09",
       "close": 651.17
+     },
+     {
+      "date": "2026-12-10",
+      "close": 669.95
      }
     ]
    },
@@ -84331,7 +84363,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Meta Platforms, Inc. (senior)",
@@ -92358,15 +92390,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 457.89
+     "date": "2026-12-10",
+     "close": 459.75
     },
-    "prev_close": 476.88,
-    "change_pct": -3.98,
+    "prev_close": 457.89,
+    "change_pct": 0.41,
     "high_52w": 555.8,
     "low_52w": 352.83,
     "history": [
@@ -93373,6 +93405,10 @@
      {
       "date": "2026-12-09",
       "close": 457.89
+     },
+     {
+      "date": "2026-12-10",
+      "close": 459.75
      }
     ]
    },
@@ -93381,7 +93417,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Microsoft Corporation (senior)",
@@ -101688,15 +101724,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 168.44
+     "date": "2026-12-10",
+     "close": 168.62
     },
-    "prev_close": 168.5,
-    "change_pct": -0.04,
+    "prev_close": 168.44,
+    "change_pct": 0.11,
     "high_52w": 228.55,
     "low_52w": 154.37,
     "history": [
@@ -102703,6 +102739,10 @@
      {
       "date": "2026-12-09",
       "close": 168.44
+     },
+     {
+      "date": "2026-12-10",
+      "close": 168.62
      }
     ]
    },
@@ -102711,7 +102751,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Morgan Stanley (senior)",
@@ -115986,15 +116026,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 132.82
+     "date": "2026-12-10",
+     "close": 131.38
     },
-    "prev_close": 129.86,
-    "change_pct": 2.28,
+    "prev_close": 132.82,
+    "change_pct": -1.08,
     "high_52w": 239.24,
     "low_52w": 125.53,
     "history": [
@@ -117001,6 +117041,10 @@
      {
       "date": "2026-12-09",
       "close": 132.82
+     },
+     {
+      "date": "2026-12-10",
+      "close": 131.38
      }
     ]
    },
@@ -117009,7 +117053,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "NVIDIA Corporation (senior)",
@@ -122701,15 +122745,15 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-09",
-     "close": 99.35
+     "date": "2026-12-10",
+     "close": 102.61
     },
-    "prev_close": 97.18,
-    "change_pct": 2.23,
+    "prev_close": 99.35,
+    "change_pct": 3.28,
     "high_52w": 248.15,
     "low_52w": 94.8,
     "history": [
@@ -123716,6 +123760,10 @@
      {
       "date": "2026-12-09",
       "close": 99.35
+     },
+     {
+      "date": "2026-12-10",
+      "close": 102.61
      }
     ]
    },
@@ -123724,7 +123772,7 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-10T00:40:22.498Z",
+    "fetched_at": "2026-12-10T14:52:37.972Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Oracle Corporation (senior)",
