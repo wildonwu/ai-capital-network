@@ -1,6 +1,6 @@
 {
  "schema": "acn-market-1",
- "generated_at": "2026-12-19T00:40:23.407Z",
+ "generated_at": "2026-12-22T00:40:20.968Z",
  "companies": {
   "Google": {
    "node_id": "Google",
@@ -9,22 +9,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 282.49
+     "date": "2026-12-21",
+     "close": 290.16
     },
-    "prev_close": 279.92,
-    "change_pct": 0.92,
+    "prev_close": 282.49,
+    "change_pct": 2.72,
     "high_52w": 402.62,
     "low_52w": 262.57,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 307.16
-     },
      {
       "date": "2025-12-22",
       "close": 309.78
@@ -1024,6 +1020,10 @@
      {
       "date": "2026-12-18",
       "close": 282.49
+     },
+     {
+      "date": "2026-12-21",
+      "close": 290.16
      }
     ]
    },
@@ -1032,13 +1032,13 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Alphabet Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
-    "capped_unresolved": 488,
+    "capped_unresolved": 493,
     "ambiguous_skipped": 0,
     "outliers_dropped": 5,
     "package_legs_dropped": 55,
@@ -2971,17 +2971,17 @@
      },
      {
       "date": "2026-12-07",
-      "spread_bp": 81,
-      "points_pct": -0.83,
+      "spread_bp": 94,
+      "points_pct": -0.26,
       "status": "observed",
-      "priced": 4,
+      "priced": 8,
       "inferred": 0,
       "observed_on": "2026-12-07"
      },
      {
       "date": "2026-12-08",
-      "spread_bp": 81,
-      "points_pct": -0.83,
+      "spread_bp": 94,
+      "points_pct": -0.26,
       "status": "carried",
       "priced": 0,
       "inferred": 0,
@@ -2989,8 +2989,8 @@
      },
      {
       "date": "2026-12-09",
-      "spread_bp": 81,
-      "points_pct": -0.83,
+      "spread_bp": 94,
+      "points_pct": -0.26,
       "status": "carried",
       "priced": 0,
       "inferred": 0,
@@ -3058,6 +3058,15 @@
       "priced": 2,
       "inferred": 0,
       "observed_on": "2026-12-18"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 83.9,
+      "points_pct": -0.7,
+      "status": "observed",
+      "priced": 2,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -3352,6 +3361,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 30,
+       "points_pct": -0.75,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-17"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 30,
        "points_pct": -0.75,
        "status": "carried",
@@ -3750,6 +3768,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 181.8,
+       "points_pct": 1.4,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-17"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 181.8,
        "points_pct": 1.4,
        "status": "carried",
@@ -4193,6 +4220,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 61,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-10"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 61,
        "points_pct": null,
        "status": "carried",
@@ -5812,6 +5848,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-07"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 78,
+       "points_pct": -0.87,
+       "status": "observed",
+       "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ],
      "5Y": [
@@ -7743,17 +7788,17 @@
       },
       {
        "date": "2026-12-07",
-       "spread_bp": 81,
-       "points_pct": -0.83,
+       "spread_bp": 94,
+       "points_pct": -0.26,
        "status": "observed",
-       "priced": 4,
+       "priced": 8,
        "inferred": 0,
        "observed_on": "2026-12-07"
       },
       {
        "date": "2026-12-08",
-       "spread_bp": 81,
-       "points_pct": -0.83,
+       "spread_bp": 94,
+       "points_pct": -0.26,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
@@ -7761,8 +7806,8 @@
       },
       {
        "date": "2026-12-09",
-       "spread_bp": 81,
-       "points_pct": -0.83,
+       "spread_bp": 94,
+       "points_pct": -0.26,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
@@ -7830,6 +7875,15 @@
        "priced": 2,
        "inferred": 0,
        "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 83.9,
+       "points_pct": -0.7,
+       "status": "observed",
+       "priced": 2,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -7837,7 +7891,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": [
       {
@@ -7859,22 +7913,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 264.38
+     "date": "2026-12-21",
+     "close": 269.62
     },
-    "prev_close": 259.43,
-    "change_pct": 1.91,
+    "prev_close": 264.38,
+    "change_pct": 1.98,
     "high_52w": 284.02,
     "low_52w": 198.79,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 227.35
-     },
      {
       "date": "2025-12-22",
       "close": 228.43
@@ -8874,6 +8924,10 @@
      {
       "date": "2026-12-18",
       "close": 264.38
+     },
+     {
+      "date": "2026-12-21",
+      "close": 269.62
      }
     ]
    },
@@ -8882,11 +8936,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Amazon.com, Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
     "capped_unresolved": 465,
     "ambiguous_skipped": 0,
@@ -11133,6 +11187,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-15"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 84,
+      "points_pct": -0.69,
+      "status": "observed",
+      "priced": 2,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -11940,6 +12003,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 40,
+       "points_pct": -0.66,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-09"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 40,
        "points_pct": -0.66,
        "status": "carried",
@@ -12797,6 +12869,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 64.9,
+       "points_pct": -0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-10"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 64.9,
        "points_pct": -0.7,
        "status": "carried",
@@ -15040,6 +15121,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 76,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-11"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 76,
        "points_pct": null,
        "status": "carried",
@@ -17298,6 +17388,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 78.5,
+       "points_pct": -0.85,
+       "status": "observed",
+       "priced": 2,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ],
      "5Y": [
@@ -19541,6 +19640,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 84,
+       "points_pct": -0.69,
+       "status": "observed",
+       "priced": 2,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -19548,7 +19656,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": []
     }
@@ -19565,22 +19673,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 512.84
+     "date": "2026-12-21",
+     "close": 504.94
     },
-    "prev_close": 507.18,
-    "change_pct": 1.12,
+    "prev_close": 512.84,
+    "change_pct": -1.54,
     "high_52w": 649.42,
     "low_52w": 190.95,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 213.43
-     },
      {
       "date": "2025-12-22",
       "close": 214.95
@@ -20580,6 +20684,10 @@
      {
       "date": "2026-12-18",
       "close": 512.84
+     },
+     {
+      "date": "2026-12-21",
+      "close": 504.94
      }
     ]
    },
@@ -20588,11 +20696,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Advanced Micro Devices, Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 1,
     "capped_unresolved": 383,
     "ambiguous_skipped": 0,
@@ -22713,6 +22821,15 @@
       "priced": 1,
       "inferred": 0,
       "observed_on": "2026-12-18"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 126,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-18"
      }
     ],
     "tenors": {
@@ -24150,6 +24267,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 29.7,
+       "points_pct": -0.5,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-02"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 29.7,
        "points_pct": -0.5,
        "status": "carried",
@@ -25628,6 +25754,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 47,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-06"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 47,
        "points_pct": null,
        "status": "carried",
@@ -27166,6 +27301,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-01"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 109.8,
+       "points_pct": -10.89,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-01"
       }
      ],
      "4Y": [
@@ -28638,6 +28782,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 120.9,
+       "points_pct": -13.5,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-10"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 120.9,
        "points_pct": -13.5,
        "status": "carried",
@@ -30761,6 +30914,15 @@
        "priced": 1,
        "inferred": 0,
        "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 126,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-18"
       }
      ]
     },
@@ -30768,7 +30930,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": []
     }
@@ -30785,22 +30947,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 46.56
+     "date": "2026-12-21",
+     "close": 46.9
     },
-    "prev_close": 46.11,
-    "change_pct": 0.98,
+    "prev_close": 46.56,
+    "change_pct": 0.73,
     "high_52w": 64.81,
     "low_52w": 44.21,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 55.27
-     },
      {
       "date": "2025-12-22",
       "close": 55.88
@@ -31800,6 +31958,10 @@
      {
       "date": "2026-12-18",
       "close": 46.56
+     },
+     {
+      "date": "2026-12-21",
+      "close": 46.9
      }
     ]
    },
@@ -31808,11 +31970,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Bank of America Corporation (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
     "capped_unresolved": 259,
     "ambiguous_skipped": 0,
@@ -33978,6 +34140,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-16"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 71,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-16"
      }
     ],
     "tenors": {
@@ -35961,6 +36132,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-08"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 29,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-08"
       }
      ],
      "2Y": [
@@ -37808,6 +37988,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-10-26"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 43.5,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-26"
       }
      ],
      "3Y": [
@@ -39604,6 +39793,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 50,
+       "points_pct": -1.19,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 50,
        "points_pct": -1.19,
        "status": "carried",
@@ -41451,6 +41649,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 62.5,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-08"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 62.5,
        "points_pct": null,
        "status": "carried",
@@ -43619,6 +43826,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-16"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 71,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-16"
       }
      ]
     },
@@ -43626,7 +43842,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": []
     }
@@ -43643,22 +43859,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 391.05
+     "date": "2026-12-21",
+     "close": 399.79
     },
-    "prev_close": 389.05,
-    "change_pct": 0.51,
+    "prev_close": 391.05,
+    "change_pct": 2.24,
     "high_52w": 481.57,
     "low_52w": 291.53,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 340.36
-     },
      {
       "date": "2025-12-22",
       "close": 341.45
@@ -44658,6 +44870,10 @@
      {
       "date": "2026-12-18",
       "close": 391.05
+     },
+     {
+      "date": "2026-12-21",
+      "close": 399.79
      }
     ]
    },
@@ -44666,11 +44882,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Broadcom Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
     "capped_unresolved": 701,
     "ambiguous_skipped": 0,
@@ -46791,6 +47007,15 @@
       "priced": 1,
       "inferred": 0,
       "observed_on": "2026-12-18"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 165,
+      "points_pct": null,
+      "status": "observed",
+      "priced": 1,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -47301,6 +47526,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 79.4,
+       "points_pct": -0.23,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-03"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 79.4,
        "points_pct": -0.23,
        "status": "carried",
@@ -48095,6 +48329,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 105,
+       "points_pct": 0.1,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 105,
        "points_pct": 0.1,
        "status": "carried",
@@ -50155,6 +50398,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 137,
+       "points_pct": 1.01,
+       "status": "observed",
+       "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ],
      "4Y": [
@@ -52203,6 +52455,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 150.7,
+       "points_pct": 1.78,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-16"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 150.7,
        "points_pct": 1.78,
        "status": "carried",
@@ -54326,6 +54587,15 @@
        "priced": 1,
        "inferred": 0,
        "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 165,
+       "points_pct": null,
+       "status": "observed",
+       "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -54333,7 +54603,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": []
     }
@@ -54350,22 +54620,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 110.44
+     "date": "2026-12-21",
+     "close": 110.65
     },
-    "prev_close": 108.27,
-    "change_pct": 2,
+    "prev_close": 110.44,
+    "change_pct": 0.19,
     "high_52w": 145.67,
     "low_52w": 104.29,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 114.86
-     },
      {
       "date": "2025-12-22",
       "close": 118.09
@@ -55365,6 +55631,10 @@
      {
       "date": "2026-12-18",
       "close": 110.44
+     },
+     {
+      "date": "2026-12-21",
+      "close": 110.65
      }
     ]
    },
@@ -55373,134 +55643,17 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Citigroup Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
-    "capped_unresolved": 278,
+    "capped_unresolved": 276,
     "ambiguous_skipped": 0,
     "outliers_dropped": 3,
     "package_legs_dropped": 10,
     "series": [
-     {
-      "date": "2025-12-15",
-      "spread_bp": 57,
-      "points_pct": null,
-      "status": "observed",
-      "priced": 1,
-      "inferred": 0,
-      "observed_on": "2025-12-15"
-     },
-     {
-      "date": "2025-12-16",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "observed",
-      "priced": 2,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-17",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-18",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-19",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-22",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-23",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-24",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-26",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-29",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-30",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-31",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-02",
-      "spread_bp": 56,
-      "points_pct": null,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
      {
       "date": "2026-01-05",
       "spread_bp": 53.5,
@@ -57660,6 +57813,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-14"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 69.5,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-14"
      }
     ],
     "tenors": {
@@ -59673,6 +59835,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 36,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-14"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 36,
        "points_pct": null,
        "status": "carried",
@@ -61832,6 +62003,15 @@
        "priced": 1,
        "inferred": 0,
        "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 45,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-18"
       }
      ],
      "3Y": [
@@ -63835,6 +64015,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 51,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-04"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 51,
        "points_pct": null,
        "status": "carried",
@@ -65994,126 +66183,18 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-09"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 323.3,
+       "points_pct": 8.18,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-09"
       }
      ],
      "5Y": [
-      {
-       "date": "2025-12-15",
-       "spread_bp": 57,
-       "points_pct": null,
-       "status": "observed",
-       "priced": 1,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-16",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "observed",
-       "priced": 2,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-17",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-18",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-19",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-22",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-23",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-24",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-26",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-29",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-30",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-31",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-02",
-       "spread_bp": 56,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
       {
        "date": "2026-01-05",
        "spread_bp": 53.5,
@@ -68273,6 +68354,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-14"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 69.5,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-14"
       }
      ]
     },
@@ -68280,7 +68370,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": []
     }
@@ -68297,22 +68387,18 @@
    "curated_at": "2026-11-05",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 55.51
+     "date": "2026-12-21",
+     "close": 54.86
     },
-    "prev_close": 51.61,
-    "change_pct": 7.56,
+    "prev_close": 55.51,
+    "change_pct": -1.17,
     "high_52w": 137.98,
     "low_52w": 39.51,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 83
-     },
      {
       "date": "2025-12-22",
       "close": 84.83
@@ -69312,12 +69398,16 @@
      {
       "date": "2026-12-18",
       "close": 55.51
+     },
+     {
+      "date": "2026-12-21",
+      "close": 54.86
      }
     ]
    },
    "financials": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "SEC XBRL companyfacts (data.sec.gov)",
     "latest_filing": {
      "form": "10-Q",
@@ -69715,35 +69805,17 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "CoreWeave, Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
-    "inferred_trades": 119,
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
+    "inferred_trades": 121,
     "capped_unresolved": 138,
     "ambiguous_skipped": 0,
-    "outliers_dropped": 16,
+    "outliers_dropped": 17,
     "package_legs_dropped": 0,
     "series": [
-     {
-      "date": "2025-12-15",
-      "spread_bp": 816.6,
-      "points_pct": 10.71,
-      "status": "observed",
-      "priced": 1,
-      "inferred": 0,
-      "observed_on": "2025-12-15"
-     },
-     {
-      "date": "2025-12-16",
-      "spread_bp": 816.6,
-      "points_pct": 10.71,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-15"
-     },
      {
       "date": "2025-12-17",
       "spread_bp": 877.5,
@@ -72002,6 +72074,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-17"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 1174.2,
+      "points_pct": 19.63,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-17"
      }
     ],
     "tenors": {
@@ -73025,6 +73106,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 761.7,
+       "points_pct": 2.5,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-07"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 761.7,
        "points_pct": 2.5,
        "status": "carried",
@@ -75292,6 +75382,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-10"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 850.3,
+       "points_pct": 5.88,
+       "status": "inferred",
+       "priced": 0,
+       "inferred": 1,
+       "observed_on": "2026-12-21"
       }
      ],
      "3Y": [
@@ -76737,6 +76836,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 1094,
+       "points_pct": 13.06,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-08"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 1094,
        "points_pct": 13.06,
        "status": "carried",
@@ -78437,27 +78545,18 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-16"
-      }
-     ],
-     "5Y": [
-      {
-       "date": "2025-12-15",
-       "spread_bp": 816.6,
-       "points_pct": 10.71,
-       "status": "observed",
-       "priced": 1,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
       },
       {
-       "date": "2025-12-16",
-       "spread_bp": 816.6,
-       "points_pct": 10.71,
+       "date": "2026-12-21",
+       "spread_bp": 1300.8,
+       "points_pct": 21.25,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
+       "observed_on": "2026-12-16"
+      }
+     ],
+     "5Y": [
       {
        "date": "2025-12-17",
        "spread_bp": 877.5,
@@ -80716,6 +80815,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-17"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 1174.2,
+       "points_pct": 19.63,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-17"
       }
      ]
     },
@@ -80723,7 +80831,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": [
       {
@@ -80995,22 +81103,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 712.46
+     "date": "2026-12-21",
+     "close": 722.49
     },
-    "prev_close": 703.8,
-    "change_pct": 1.23,
+    "prev_close": 712.46,
+    "change_pct": 1.41,
     "high_52w": 777.59,
     "low_52w": 525.72,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 658.77
-     },
      {
       "date": "2025-12-22",
       "close": 661.5
@@ -82010,6 +82114,10 @@
      {
       "date": "2026-12-18",
       "close": 712.46
+     },
+     {
+      "date": "2026-12-21",
+      "close": 722.49
      }
     ]
    },
@@ -82018,557 +82126,17 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Meta Platforms, Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
-    "capped_unresolved": 525,
+    "capped_unresolved": 523,
     "ambiguous_skipped": 0,
     "outliers_dropped": 0,
     "package_legs_dropped": 43,
     "series": [
-     {
-      "date": "2025-12-16",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "observed",
-      "priced": 1,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-17",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-18",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-19",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-22",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-23",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-24",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-26",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-29",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-30",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2025-12-31",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-02",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-05",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-06",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-07",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-08",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-09",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-12",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-13",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-14",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-15",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-16",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-20",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-21",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-22",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-23",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-26",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-27",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-28",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-29",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-01-30",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-02",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-03",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-04",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-05",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-06",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-09",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-10",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-11",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-12",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-13",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-17",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-18",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-19",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-20",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-23",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-24",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-25",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-26",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-02-27",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-02",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-03",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-04",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-05",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-06",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-09",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-10",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-11",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-12",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
-     {
-      "date": "2026-03-13",
-      "spread_bp": 59.8,
-      "points_pct": -1.82,
-      "status": "carried",
-      "priced": 0,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
      {
       "date": "2026-03-16",
       "spread_bp": 61.9,
@@ -84236,17 +83804,17 @@
      },
      {
       "date": "2026-12-10",
-      "spread_bp": 113,
-      "points_pct": 0.52,
+      "spread_bp": 112,
+      "points_pct": 0.48,
       "status": "observed",
-      "priced": 3,
+      "priced": 4,
       "inferred": 0,
       "observed_on": "2026-12-10"
      },
      {
       "date": "2026-12-11",
-      "spread_bp": 113,
-      "points_pct": 0.52,
+      "spread_bp": 112,
+      "points_pct": 0.48,
       "status": "carried",
       "priced": 0,
       "inferred": 0,
@@ -84254,8 +83822,8 @@
      },
      {
       "date": "2026-12-14",
-      "spread_bp": 112.1,
-      "points_pct": 0.52,
+      "spread_bp": 98.9,
+      "points_pct": -0.05,
       "status": "observed",
       "priced": 2,
       "inferred": 0,
@@ -84263,8 +83831,8 @@
      },
      {
       "date": "2026-12-15",
-      "spread_bp": 110.6,
-      "points_pct": 0.46,
+      "spread_bp": 100.5,
+      "points_pct": 0.02,
       "status": "observed",
       "priced": 2,
       "inferred": 0,
@@ -84272,8 +83840,8 @@
      },
      {
       "date": "2026-12-16",
-      "spread_bp": 110.6,
-      "points_pct": 0.46,
+      "spread_bp": 100.5,
+      "points_pct": 0.02,
       "status": "carried",
       "priced": 0,
       "inferred": 0,
@@ -84296,6 +83864,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-17"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 105,
+      "points_pct": 0.22,
+      "status": "observed",
+      "priced": 2,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -85361,6 +84938,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-10-02"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 206.3,
+       "points_pct": 0.23,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-02"
       }
      ],
      "2Y": [],
@@ -86136,6 +85722,15 @@
        "points_pct": null,
        "status": "observed",
        "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 72,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-18"
       }
@@ -88066,549 +87661,18 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-14"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 101,
+       "points_pct": 0.04,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-14"
       }
      ],
      "5Y": [
-      {
-       "date": "2025-12-16",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "observed",
-       "priced": 1,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-17",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-18",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-19",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-22",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-23",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-24",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-26",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-29",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-30",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-31",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-02",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-05",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-06",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-07",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-08",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-09",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-12",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-13",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-14",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-15",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-16",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-20",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-21",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-22",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-23",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-26",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-27",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-28",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-29",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-01-30",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-02",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-03",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-04",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-05",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-06",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-09",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-10",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-11",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-12",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-13",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-17",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-18",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-19",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-20",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-23",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-24",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-25",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-26",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-02-27",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-02",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-03",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-04",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-05",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-06",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-09",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-10",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-11",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-12",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2026-03-13",
-       "spread_bp": 59.8,
-       "points_pct": -1.82,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
       {
        "date": "2026-03-16",
        "spread_bp": 61.9,
@@ -90276,17 +89340,17 @@
       },
       {
        "date": "2026-12-10",
-       "spread_bp": 113,
-       "points_pct": 0.52,
+       "spread_bp": 112,
+       "points_pct": 0.48,
        "status": "observed",
-       "priced": 3,
+       "priced": 4,
        "inferred": 0,
        "observed_on": "2026-12-10"
       },
       {
        "date": "2026-12-11",
-       "spread_bp": 113,
-       "points_pct": 0.52,
+       "spread_bp": 112,
+       "points_pct": 0.48,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
@@ -90294,8 +89358,8 @@
       },
       {
        "date": "2026-12-14",
-       "spread_bp": 112.1,
-       "points_pct": 0.52,
+       "spread_bp": 98.9,
+       "points_pct": -0.05,
        "status": "observed",
        "priced": 2,
        "inferred": 0,
@@ -90303,8 +89367,8 @@
       },
       {
        "date": "2026-12-15",
-       "spread_bp": 110.6,
-       "points_pct": 0.46,
+       "spread_bp": 100.5,
+       "points_pct": 0.02,
        "status": "observed",
        "priced": 2,
        "inferred": 0,
@@ -90312,8 +89376,8 @@
       },
       {
        "date": "2026-12-16",
-       "spread_bp": 110.6,
-       "points_pct": 0.46,
+       "spread_bp": 100.5,
+       "points_pct": 0.02,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
@@ -90336,6 +89400,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-17"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 105,
+       "points_pct": 0.22,
+       "status": "observed",
+       "priced": 2,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -90343,7 +89416,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": []
     }
@@ -90360,22 +89433,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 452.15
+     "date": "2026-12-21",
+     "close": 458.76
     },
-    "prev_close": 439.2,
-    "change_pct": 2.95,
+    "prev_close": 452.15,
+    "change_pct": 1.46,
     "high_52w": 555.8,
     "low_52w": 352.83,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 485.92
-     },
      {
       "date": "2025-12-22",
       "close": 484.92
@@ -91375,6 +90444,10 @@
      {
       "date": "2026-12-18",
       "close": 452.15
+     },
+     {
+      "date": "2026-12-21",
+      "close": 458.76
      }
     ]
    },
@@ -91383,11 +90456,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Microsoft Corporation (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
     "capped_unresolved": 307,
     "ambiguous_skipped": 0,
@@ -93616,6 +92689,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-17"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 45.7,
+      "points_pct": -2.39,
+      "status": "observed",
+      "priced": 1,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -95113,6 +94195,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-10-02"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 206.3,
+       "points_pct": 0.46,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-02"
       }
      ],
      "2Y": [
@@ -95316,6 +94407,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 22,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-19"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 22,
        "points_pct": null,
        "status": "carried",
@@ -95786,6 +94886,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 29,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-17"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 29,
        "points_pct": null,
        "status": "carried",
@@ -97813,6 +96922,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 40.5,
+       "points_pct": -2.41,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-14"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 40.5,
        "points_pct": -2.41,
        "status": "carried",
@@ -100044,6 +99162,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-17"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 45.7,
+       "points_pct": -2.39,
+       "status": "observed",
+       "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -100051,7 +99178,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": []
     }
@@ -100068,22 +99195,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 168.21
+     "date": "2026-12-21",
+     "close": 168.4
     },
-    "prev_close": 167.8,
-    "change_pct": 0.24,
+    "prev_close": 168.21,
+    "change_pct": 0.11,
     "high_52w": 228.55,
     "low_52w": 154.37,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 176.98
-     },
      {
       "date": "2025-12-22",
       "close": 179.76
@@ -101083,6 +100206,10 @@
      {
       "date": "2026-12-18",
       "close": 168.21
+     },
+     {
+      "date": "2026-12-21",
+      "close": 168.4
      }
     ]
    },
@@ -101091,11 +100218,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Morgan Stanley (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
     "capped_unresolved": 275,
     "ambiguous_skipped": 0,
@@ -103255,6 +102382,15 @@
      },
      {
       "date": "2026-12-18",
+      "spread_bp": 70.7,
+      "points_pct": -1.28,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-10"
+     },
+     {
+      "date": "2026-12-21",
       "spread_bp": 70.7,
       "points_pct": -1.28,
       "status": "carried",
@@ -105505,6 +104641,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-08"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 37,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-08"
       }
      ],
      "2Y": [
@@ -107478,6 +106623,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-11-19"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 42,
+       "points_pct": -1.16,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-19"
       }
      ],
      "3Y": [
@@ -109319,6 +108473,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 53,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-06"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 53,
        "points_pct": null,
        "status": "carried",
@@ -111580,6 +110743,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 61,
+       "points_pct": -1.42,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-10"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 61,
        "points_pct": -1.42,
        "status": "carried",
@@ -113748,6 +112920,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-10"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 70.7,
+       "points_pct": -1.28,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-10"
       }
      ]
     },
@@ -113755,7 +112936,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": []
     }
@@ -113772,22 +112953,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 141.22
+     "date": "2026-12-21",
+     "close": 141.44
     },
-    "prev_close": 137.77,
-    "change_pct": 2.5,
+    "prev_close": 141.22,
+    "change_pct": 0.16,
     "high_52w": 239.24,
     "low_52w": 119.22,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 180.99
-     },
      {
       "date": "2025-12-22",
       "close": 183.69
@@ -114787,6 +113964,10 @@
      {
       "date": "2026-12-18",
       "close": 141.22
+     },
+     {
+      "date": "2026-12-21",
+      "close": 141.44
      }
     ]
    },
@@ -114795,11 +113976,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "NVIDIA Corporation (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
     "capped_unresolved": 847,
     "ambiguous_skipped": 0,
@@ -116056,6 +115237,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-17"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 131,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-17"
      }
     ],
     "tenors": {
@@ -116066,6 +115256,15 @@
        "points_pct": null,
        "status": "observed",
        "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 90,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-18"
       }
@@ -116946,6 +116145,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 105,
+       "points_pct": 0.1,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-23"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 105,
        "points_pct": 0.1,
        "status": "carried",
@@ -117836,6 +117044,15 @@
        "priced": 2,
        "inferred": 0,
        "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 107,
+       "points_pct": 0.19,
+       "status": "observed",
+       "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ],
      "4Y": [
@@ -119530,6 +118747,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-08"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 126.1,
+       "points_pct": 1.03,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-08"
       }
      ],
      "5Y": [
@@ -120783,6 +120009,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-17"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 131,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-17"
       }
      ]
     },
@@ -120790,7 +120025,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": [
       {
@@ -120812,22 +120047,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-18",
-     "close": 120.46
+     "date": "2026-12-21",
+     "close": 120.98
     },
-    "prev_close": 120.01,
-    "change_pct": 0.37,
+    "prev_close": 120.46,
+    "change_pct": 0.43,
     "high_52w": 248.15,
     "low_52w": 94.8,
     "history": [
-     {
-      "date": "2025-12-19",
-      "close": 191.97
-     },
      {
       "date": "2025-12-22",
       "close": 198.38
@@ -121827,6 +121058,10 @@
      {
       "date": "2026-12-18",
       "close": 120.46
+     },
+     {
+      "date": "2026-12-21",
+      "close": 120.98
      }
     ]
    },
@@ -121835,35 +121070,17 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-19T00:40:23.407Z",
+    "fetched_at": "2026-12-22T00:40:20.968Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Oracle Corporation (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_18.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_21.zip",
     "inferred_trades": 0,
-    "capped_unresolved": 1372,
+    "capped_unresolved": 1358,
     "ambiguous_skipped": 0,
-    "outliers_dropped": 15,
+    "outliers_dropped": 14,
     "package_legs_dropped": 56,
     "series": [
-     {
-      "date": "2025-12-15",
-      "spread_bp": 149,
-      "points_pct": 2.11,
-      "status": "observed",
-      "priced": 6,
-      "inferred": 0,
-      "observed_on": "2025-12-15"
-     },
-     {
-      "date": "2025-12-16",
-      "spread_bp": 142.3,
-      "points_pct": 1.85,
-      "status": "observed",
-      "priced": 2,
-      "inferred": 0,
-      "observed_on": "2025-12-16"
-     },
      {
       "date": "2025-12-17",
       "spread_bp": 153,
@@ -124008,12 +123225,12 @@
      },
      {
       "date": "2026-12-02",
-      "spread_bp": 359.1,
-      "points_pct": 10.17,
-      "status": "carried",
-      "priced": 0,
+      "spread_bp": 358.5,
+      "points_pct": 10.14,
+      "status": "observed",
+      "priced": 4,
       "inferred": 0,
-      "observed_on": "2026-12-01"
+      "observed_on": "2026-12-02"
      },
      {
       "date": "2026-12-03",
@@ -124122,361 +123339,19 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-16"
+     },
+     {
+      "date": "2026-12-21",
+      "spread_bp": 345.1,
+      "points_pct": 9.59,
+      "status": "observed",
+      "priced": 2,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
      "1Y": [
-      {
-       "date": "2025-12-15",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "observed",
-       "priced": 1,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-16",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-17",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-18",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-19",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-22",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-23",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-24",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-26",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-29",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-30",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-31",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-02",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-05",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-06",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-07",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-08",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-09",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-12",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-13",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-14",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-15",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-16",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-20",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-21",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-22",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-23",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-26",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-27",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-28",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-29",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-01-30",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-02-02",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-02-03",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-02-04",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-02-05",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-02-06",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-02-09",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2026-02-10",
-       "spread_bp": 75,
-       "points_pct": null,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
       {
        "date": "2026-02-11",
        "spread_bp": 69,
@@ -126402,31 +125277,22 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 170,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-15"
       }
      ],
      "2Y": [
       {
-       "date": "2025-12-16",
-       "spread_bp": 85,
-       "points_pct": -0.32,
-       "status": "observed",
-       "priced": 3,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
-       "date": "2025-12-17",
-       "spread_bp": 85,
-       "points_pct": -0.32,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
-      {
        "date": "2025-12-18",
-       "spread_bp": 77,
-       "points_pct": -0.34,
+       "spread_bp": 156.9,
+       "points_pct": 0.83,
        "status": "observed",
        "priced": 2,
        "inferred": 0,
@@ -126434,309 +125300,309 @@
       },
       {
        "date": "2025-12-19",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2025-12-22",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2025-12-23",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2025-12-24",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2025-12-26",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2025-12-29",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2025-12-30",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2025-12-31",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2026-01-02",
-       "spread_bp": 77,
-       "points_pct": -0.34,
-       "status": "carried",
-       "priced": 0,
-       "inferred": 0,
-       "observed_on": "2025-12-18"
-      },
-      {
-       "date": "2026-01-05",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "observed",
        "priced": 1,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2025-12-22",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2025-12-23",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2025-12-24",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2025-12-26",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2025-12-29",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2025-12-30",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2025-12-31",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2026-01-02",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
+      },
+      {
+       "date": "2026-01-05",
+       "spread_bp": 148,
+       "points_pct": 0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-06",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-07",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-08",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-09",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-12",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-13",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-14",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-15",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-16",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-20",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-21",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-22",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-23",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-26",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-27",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-28",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-29",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-01-30",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-02-02",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-02-03",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-02-04",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-02-05",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-02-06",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-02-09",
-       "spread_bp": 87,
-       "points_pct": -0.25,
+       "spread_bp": 148,
+       "points_pct": 0.7,
        "status": "carried",
        "priced": 0,
        "inferred": 0,
-       "observed_on": "2026-01-05"
+       "observed_on": "2025-12-19"
       },
       {
        "date": "2026-02-10",
@@ -128666,6 +127532,15 @@
       },
       {
        "date": "2026-12-18",
+       "spread_bp": 285.2,
+       "points_pct": 3.06,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-11"
+      },
+      {
+       "date": "2026-12-21",
        "spread_bp": 285.2,
        "points_pct": 3.06,
        "status": "carried",
@@ -130726,6 +129601,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-03"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 297,
+       "points_pct": 5.24,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-03"
       }
      ],
      "4Y": [
@@ -132708,27 +131592,18 @@
        "priced": 1,
        "inferred": 0,
        "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 343.2,
+       "points_pct": 8.8,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-18"
       }
      ],
      "5Y": [
-      {
-       "date": "2025-12-15",
-       "spread_bp": 149,
-       "points_pct": 2.11,
-       "status": "observed",
-       "priced": 6,
-       "inferred": 0,
-       "observed_on": "2025-12-15"
-      },
-      {
-       "date": "2025-12-16",
-       "spread_bp": 142.3,
-       "points_pct": 1.85,
-       "status": "observed",
-       "priced": 2,
-       "inferred": 0,
-       "observed_on": "2025-12-16"
-      },
       {
        "date": "2025-12-17",
        "spread_bp": 153,
@@ -134873,12 +133748,12 @@
       },
       {
        "date": "2026-12-02",
-       "spread_bp": 359.1,
-       "points_pct": 10.17,
-       "status": "carried",
-       "priced": 0,
+       "spread_bp": 358.5,
+       "points_pct": 10.14,
+       "status": "observed",
+       "priced": 4,
        "inferred": 0,
-       "observed_on": "2026-12-01"
+       "observed_on": "2026-12-02"
       },
       {
        "date": "2026-12-03",
@@ -134987,6 +133862,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-16"
+      },
+      {
+       "date": "2026-12-21",
+       "spread_bp": 345.1,
+       "points_pct": 9.59,
+       "status": "observed",
+       "priced": 2,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -134994,9 +133878,13 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-18"
+      "as_of": "2026-12-21"
      },
      "periods": [
+      {
+       "from": "2025-12-23",
+       "to": "2025-12-24"
+      },
       {
        "from": "2026-10-26",
        "to": "2026-10-26"
