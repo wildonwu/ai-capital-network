@@ -1,6 +1,6 @@
 {
  "schema": "acn-market-1",
- "generated_at": "2026-12-30T00:40:25.011Z",
+ "generated_at": "2026-12-31T00:40:20.543Z",
  "companies": {
   "Google": {
    "node_id": "Google",
@@ -9,22 +9,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 285.55
+     "date": "2026-12-30",
+     "close": 282.05
     },
-    "prev_close": 290.16,
-    "change_pct": -1.59,
+    "prev_close": 285.55,
+    "change_pct": -1.23,
     "high_52w": 402.62,
     "low_52w": 262.57,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 313.85
-     },
      {
       "date": "2025-12-31",
       "close": 313
@@ -1024,6 +1020,10 @@
      {
       "date": "2026-12-29",
       "close": 285.55
+     },
+     {
+      "date": "2026-12-30",
+      "close": 282.05
      }
     ]
    },
@@ -1032,11 +1032,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Alphabet Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
     "capped_unresolved": 492,
     "ambiguous_skipped": 0,
@@ -3112,6 +3112,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-21"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 83.9,
+      "points_pct": -0.7,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -3460,6 +3469,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 30,
+       "points_pct": -0.75,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-17"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 30,
        "points_pct": -0.75,
        "status": "carried",
@@ -3912,6 +3930,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 181.8,
+       "points_pct": 1.4,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-17"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 181.8,
        "points_pct": 1.4,
        "status": "carried",
@@ -4409,6 +4436,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 61,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-10"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 61,
        "points_pct": null,
        "status": "carried",
@@ -6076,6 +6112,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 78,
+       "points_pct": -0.87,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 78,
        "points_pct": -0.87,
        "status": "carried",
@@ -8154,6 +8199,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 83.9,
+       "points_pct": -0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -8161,7 +8215,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": [
       {
@@ -8183,22 +8237,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 273.99
+     "date": "2026-12-30",
+     "close": 271.84
     },
-    "prev_close": 274.04,
-    "change_pct": -0.02,
+    "prev_close": 273.99,
+    "change_pct": -0.78,
     "high_52w": 284.02,
     "low_52w": 198.79,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 232.53
-     },
      {
       "date": "2025-12-31",
       "close": 230.82
@@ -9198,6 +9248,10 @@
      {
       "date": "2026-12-29",
       "close": 273.99
+     },
+     {
+      "date": "2026-12-30",
+      "close": 271.84
      }
     ]
    },
@@ -9206,13 +9260,13 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Amazon.com, Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
-    "capped_unresolved": 465,
+    "capped_unresolved": 466,
     "ambiguous_skipped": 0,
     "outliers_dropped": 0,
     "package_legs_dropped": 63,
@@ -11349,6 +11403,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-21"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 84,
+      "points_pct": -0.69,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -12210,6 +12273,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 40,
+       "points_pct": -0.66,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-09"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 40,
        "points_pct": -0.66,
        "status": "carried",
@@ -13121,6 +13193,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 64.9,
+       "points_pct": -0.7,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-10"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 64.9,
        "points_pct": -0.7,
        "status": "carried",
@@ -14122,6 +14203,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 63.9,
+       "points_pct": -1,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-22"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 63.9,
        "points_pct": -1,
        "status": "carried",
@@ -15897,6 +15987,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 78.5,
+       "points_pct": -0.85,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 78.5,
        "points_pct": -0.85,
        "status": "carried",
@@ -18038,6 +18137,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 84,
+       "points_pct": -0.69,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -18045,7 +18153,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": []
     }
@@ -18062,22 +18170,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 476.95
+     "date": "2026-12-30",
+     "close": 473.05
     },
-    "prev_close": 484.13,
-    "change_pct": -1.48,
+    "prev_close": 476.95,
+    "change_pct": -0.82,
     "high_52w": 649.42,
     "low_52w": 190.95,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 215.34
-     },
      {
       "date": "2025-12-31",
       "close": 214.16
@@ -19077,6 +19181,10 @@
      {
       "date": "2026-12-29",
       "close": 476.95
+     },
+     {
+      "date": "2026-12-30",
+      "close": 473.05
      }
     ]
    },
@@ -19085,13 +19193,13 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Advanced Micro Devices, Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 1,
-    "capped_unresolved": 383,
+    "capped_unresolved": 384,
     "ambiguous_skipped": 0,
     "outliers_dropped": 2,
     "package_legs_dropped": 59,
@@ -21264,6 +21372,15 @@
       "priced": 1,
       "inferred": 0,
       "observed_on": "2026-12-29"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 128.5,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-29"
      }
     ],
     "tenors": {
@@ -22755,6 +22872,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 29.7,
+       "points_pct": -0.5,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-02"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 29.7,
        "points_pct": -0.5,
        "status": "carried",
@@ -24287,6 +24413,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 47,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-06"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 47,
        "points_pct": null,
        "status": "carried",
@@ -25879,6 +26014,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-01"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 109.8,
+       "points_pct": -10.89,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-01"
       }
      ],
      "4Y": [
@@ -27405,6 +27549,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 120.9,
+       "points_pct": -13.5,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-10"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 120.9,
        "points_pct": -13.5,
        "status": "carried",
@@ -29582,6 +29735,15 @@
        "priced": 1,
        "inferred": 0,
        "observed_on": "2026-12-29"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 128.5,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-29"
       }
      ]
     },
@@ -29589,7 +29751,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": []
     }
@@ -29606,22 +29768,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 47.19
+     "date": "2026-12-30",
+     "close": 46.7
     },
-    "prev_close": 47.23,
-    "change_pct": -0.08,
+    "prev_close": 47.19,
+    "change_pct": -1.04,
     "high_52w": 64.81,
     "low_52w": 44.21,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 55.28
-     },
      {
       "date": "2025-12-31",
       "close": 55
@@ -30621,6 +30779,10 @@
      {
       "date": "2026-12-29",
       "close": 47.19
+     },
+     {
+      "date": "2026-12-30",
+      "close": 46.7
      }
     ]
    },
@@ -30629,13 +30791,13 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Bank of America Corporation (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
-    "capped_unresolved": 257,
+    "capped_unresolved": 258,
     "ambiguous_skipped": 0,
     "outliers_dropped": 5,
     "package_legs_dropped": 8,
@@ -32853,6 +33015,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-16"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 71,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-16"
      }
     ],
     "tenors": {
@@ -34890,6 +35061,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-28"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 28,
+       "points_pct": -0.34,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-28"
       }
      ],
      "2Y": [
@@ -36791,6 +36971,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-28"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 41,
+       "points_pct": -1.12,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-28"
       }
      ],
      "3Y": [
@@ -38641,6 +38830,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 50,
+       "points_pct": -1.19,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 50,
        "points_pct": -1.19,
        "status": "carried",
@@ -40546,6 +40744,15 @@
        "points_pct": null,
        "status": "observed",
        "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-29"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 55.5,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-29"
       }
@@ -42764,6 +42971,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-16"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 71,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-16"
       }
      ]
     },
@@ -42771,7 +42987,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": []
     }
@@ -42788,22 +43004,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 397.98
+     "date": "2026-12-30",
+     "close": 393.69
     },
-    "prev_close": 404.12,
-    "change_pct": -1.52,
+    "prev_close": 397.98,
+    "change_pct": -1.08,
     "high_52w": 481.57,
     "low_52w": 291.53,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 349.85
-     },
      {
       "date": "2025-12-31",
       "close": 346.1
@@ -43803,6 +44015,10 @@
      {
       "date": "2026-12-29",
       "close": 397.98
+     },
+     {
+      "date": "2026-12-30",
+      "close": 393.69
      }
     ]
    },
@@ -43811,11 +44027,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Broadcom Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
     "capped_unresolved": 701,
     "ambiguous_skipped": 0,
@@ -45990,6 +46206,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-21"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 165,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -46554,6 +46779,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 79.4,
+       "points_pct": -0.23,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-03"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 79.4,
        "points_pct": -0.23,
        "status": "carried",
@@ -47402,6 +47636,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 105,
+       "points_pct": 0.1,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 105,
        "points_pct": 0.1,
        "status": "carried",
@@ -49516,6 +49759,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-23"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 134.1,
+       "points_pct": 0.93,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-23"
       }
      ],
      "4Y": [
@@ -51618,6 +51870,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 150.7,
+       "points_pct": 1.78,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-16"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 150.7,
        "points_pct": 1.78,
        "status": "carried",
@@ -53795,6 +54056,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 165,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -53802,7 +54072,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": []
     }
@@ -53819,22 +54089,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 111.68
+     "date": "2026-12-30",
+     "close": 110.65
     },
-    "prev_close": 112.05,
-    "change_pct": -0.33,
+    "prev_close": 111.68,
+    "change_pct": -0.92,
     "high_52w": 145.67,
     "low_52w": 104.29,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 117.21
-     },
      {
       "date": "2025-12-31",
       "close": 116.69
@@ -54834,6 +55100,10 @@
      {
       "date": "2026-12-29",
       "close": 111.68
+     },
+     {
+      "date": "2026-12-30",
+      "close": 110.65
      }
     ]
    },
@@ -54842,11 +55112,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Citigroup Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
     "capped_unresolved": 276,
     "ambiguous_skipped": 0,
@@ -57066,6 +57336,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-14"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 69.5,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-14"
      }
     ],
     "tenors": {
@@ -59133,6 +59412,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 37,
+       "points_pct": -0.61,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-28"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 37,
        "points_pct": -0.61,
        "status": "carried",
@@ -61346,6 +61634,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-28"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 41,
+       "points_pct": -1.12,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-28"
       }
      ],
      "3Y": [
@@ -63403,6 +63700,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 51,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-04"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 51,
        "points_pct": null,
        "status": "carried",
@@ -65614,6 +65920,15 @@
        "points_pct": null,
        "status": "observed",
        "priced": 2,
+       "inferred": 0,
+       "observed_on": "2026-12-29"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 56,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-29"
       }
@@ -67832,6 +68147,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-14"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 69.5,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-14"
       }
      ]
     },
@@ -67839,7 +68163,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": []
     }
@@ -67856,22 +68180,18 @@
    "curated_at": "2026-11-05",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 56.46
+     "date": "2026-12-30",
+     "close": 53.82
     },
-    "prev_close": 57.79,
-    "change_pct": -2.3,
+    "prev_close": 56.46,
+    "change_pct": -4.68,
     "high_52w": 137.98,
     "low_52w": 39.51,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 73.9
-     },
      {
       "date": "2025-12-31",
       "close": 71.61
@@ -68871,12 +69191,16 @@
      {
       "date": "2026-12-29",
       "close": 56.46
+     },
+     {
+      "date": "2026-12-30",
+      "close": 53.82
      }
     ]
    },
    "financials": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "SEC XBRL companyfacts (data.sec.gov)",
     "latest_filing": {
      "form": "10-Q",
@@ -69274,11 +69598,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "CoreWeave, Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 122,
     "capped_unresolved": 137,
     "ambiguous_skipped": 0,
@@ -71507,6 +71831,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-23"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 66.3,
+      "points_pct": -18.92,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-23"
      }
     ],
     "tenors": {
@@ -72590,6 +72923,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-07"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 761.7,
+       "points_pct": 2.5,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-07"
       }
      ],
      "2Y": [
@@ -73612,6 +73954,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 850.3,
+       "points_pct": 5.88,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 850.3,
        "points_pct": 5.88,
        "status": "carried",
@@ -75117,6 +75468,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 1094,
+       "points_pct": 13.06,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-08"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 1094,
        "points_pct": 13.06,
        "status": "carried",
@@ -76871,6 +77231,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-16"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 1068.2,
+       "points_pct": 15,
+       "status": "observed",
+       "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-30"
       }
      ],
      "5Y": [
@@ -79096,6 +79465,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-23"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 66.3,
+       "points_pct": -18.92,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-23"
       }
      ]
     },
@@ -79103,7 +79481,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": [
       {
@@ -79375,22 +79753,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 722.07
+     "date": "2026-12-30",
+     "close": 705.19
     },
-    "prev_close": 729.11,
-    "change_pct": -0.97,
+    "prev_close": 722.07,
+    "change_pct": -2.34,
     "high_52w": 777.59,
     "low_52w": 525.72,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 665.95
-     },
      {
       "date": "2025-12-31",
       "close": 660.09
@@ -80390,6 +80764,10 @@
      {
       "date": "2026-12-29",
       "close": 722.07
+     },
+     {
+      "date": "2026-12-30",
+      "close": 705.19
      }
     ]
    },
@@ -80398,11 +80776,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Meta Platforms, Inc. (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
     "capped_unresolved": 524,
     "ambiguous_skipped": 0,
@@ -82190,6 +82568,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-28"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 108,
+      "points_pct": 0.34,
+      "status": "observed",
+      "priced": 1,
+      "inferred": 0,
+      "observed_on": "2026-12-30"
      }
     ],
     "tenors": {
@@ -83309,6 +83696,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-10-02"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 206.3,
+       "points_pct": 0.23,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-02"
       }
      ],
      "2Y": [],
@@ -84134,6 +84530,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 72,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 72,
        "points_pct": null,
        "status": "carried",
@@ -86122,6 +86527,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-14"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 101,
+       "points_pct": 0.04,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-14"
       }
      ],
      "5Y": [
@@ -87906,6 +88320,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-28"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 108,
+       "points_pct": 0.34,
+       "status": "observed",
+       "priced": 1,
+       "inferred": 0,
+       "observed_on": "2026-12-30"
       }
      ]
     },
@@ -87913,7 +88336,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": []
     }
@@ -87930,22 +88353,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 461.84
+     "date": "2026-12-30",
+     "close": 462.17
     },
-    "prev_close": 463.73,
-    "change_pct": -0.41,
+    "prev_close": 461.84,
+    "change_pct": 0.07,
     "high_52w": 555.8,
     "low_52w": 352.83,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 487.48
-     },
      {
       "date": "2025-12-31",
       "close": 483.62
@@ -88945,6 +89364,10 @@
      {
       "date": "2026-12-29",
       "close": 461.84
+     },
+     {
+      "date": "2026-12-30",
+      "close": 462.17
      }
     ]
    },
@@ -88953,11 +89376,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Microsoft Corporation (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
     "capped_unresolved": 312,
     "ambiguous_skipped": 0,
@@ -91042,6 +91465,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-21"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 45.7,
+      "points_pct": -2.39,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -92593,6 +93025,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-10-02"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 206.3,
+       "points_pct": 0.46,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-10-02"
       }
      ],
      "2Y": [
@@ -92850,6 +93291,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 22,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-19"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 22,
        "points_pct": null,
        "status": "carried",
@@ -93374,6 +93824,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 21.9,
+       "points_pct": -2.19,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-22"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 21.9,
        "points_pct": -2.19,
        "status": "carried",
@@ -95461,6 +95920,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-22"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 39.8,
+       "points_pct": -2.42,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-22"
       }
      ],
      "5Y": [
@@ -97542,6 +98010,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 45.7,
+       "points_pct": -2.39,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -97549,7 +98026,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": []
     }
@@ -97566,22 +98043,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 166.79
+     "date": "2026-12-30",
+     "close": 164.37
     },
-    "prev_close": 167.95,
-    "change_pct": -0.69,
+    "prev_close": 166.79,
+    "change_pct": -1.45,
     "high_52w": 228.55,
     "low_52w": 154.37,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 179.08
-     },
      {
       "date": "2025-12-31",
       "close": 177.53
@@ -98581,6 +99054,10 @@
      {
       "date": "2026-12-29",
       "close": 166.79
+     },
+     {
+      "date": "2026-12-30",
+      "close": 164.37
      }
     ]
    },
@@ -98589,11 +99066,11 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Morgan Stanley (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
     "capped_unresolved": 274,
     "ambiguous_skipped": 0,
@@ -100813,6 +101290,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-10"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 70.7,
+      "points_pct": -1.28,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-10"
      }
     ],
     "tenors": {
@@ -102940,6 +103426,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-08"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 37,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-08"
       }
      ],
      "2Y": [
@@ -104967,6 +105462,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-11-19"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 42,
+       "points_pct": -1.16,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-19"
       }
      ],
      "3Y": [
@@ -106862,6 +107366,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 53,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-06"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 53,
        "points_pct": null,
        "status": "carried",
@@ -109069,6 +109582,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 61,
+       "points_pct": -1.42,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-10"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 61,
        "points_pct": -1.42,
        "status": "carried",
@@ -111291,6 +111813,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-10"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 70.7,
+       "points_pct": -1.28,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-10"
       }
      ]
     },
@@ -111298,7 +111829,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": []
     }
@@ -111315,22 +111846,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 140.11
+     "date": "2026-12-30",
+     "close": 136.67
     },
-    "prev_close": 141.85,
-    "change_pct": -1.23,
+    "prev_close": 140.11,
+    "change_pct": -2.46,
     "high_52w": 239.24,
     "low_52w": 119.22,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 187.54
-     },
      {
       "date": "2025-12-31",
       "close": 186.5
@@ -112330,6 +112857,10 @@
      {
       "date": "2026-12-29",
       "close": 140.11
+     },
+     {
+      "date": "2026-12-30",
+      "close": 136.67
      }
     ]
    },
@@ -112338,13 +112869,13 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "NVIDIA Corporation (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
-    "capped_unresolved": 848,
+    "capped_unresolved": 850,
     "ambiguous_skipped": 0,
     "outliers_dropped": 2,
     "package_legs_dropped": 17,
@@ -113653,6 +114184,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-17"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 131,
+      "points_pct": null,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-17"
      }
     ],
     "tenors": {
@@ -113713,6 +114253,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 90,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-18"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 90,
        "points_pct": null,
        "status": "carried",
@@ -114657,6 +115206,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-11-23"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 105,
+       "points_pct": 0.1,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-11-23"
       }
      ],
      "3Y": [
@@ -115589,6 +116147,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 107,
+       "points_pct": 0.19,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 107,
        "points_pct": 0.19,
        "status": "carried",
@@ -117343,6 +117910,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-28"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 130.5,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-28"
       }
      ],
      "5Y": [
@@ -118650,6 +119226,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-17"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 131,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-17"
       }
      ]
     },
@@ -118657,7 +119242,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": [
       {
@@ -118679,22 +119264,18 @@
    "curated_at": "2026-11-08",
    "price": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "Yahoo Finance chart endpoint (unofficial, daily close)",
     "currency": "USD",
     "last": {
-     "date": "2026-12-29",
-     "close": 115.26
+     "date": "2026-12-30",
+     "close": 113.42
     },
-    "prev_close": 117.71,
-    "change_pct": -2.08,
+    "prev_close": 115.26,
+    "change_pct": -1.6,
     "high_52w": 248.15,
     "low_52w": 94.8,
     "history": [
-     {
-      "date": "2025-12-30",
-      "close": 197.21
-     },
      {
       "date": "2025-12-31",
       "close": 194.91
@@ -119694,6 +120275,10 @@
      {
       "date": "2026-12-29",
       "close": 115.26
+     },
+     {
+      "date": "2026-12-30",
+      "close": 113.42
      }
     ]
    },
@@ -119702,13 +120287,13 @@
    },
    "cds": {
     "status": "ok",
-    "fetched_at": "2026-12-30T00:40:25.011Z",
+    "fetched_at": "2026-12-31T00:40:20.543Z",
     "source": "DTCC SEC public dissemination, end-of-day cumulative credit files",
     "method": "Senior single-name USD trades bucketed by tenor (5Y = on-the-run contract). Spread-quoted trades are used as is. For upfront trades DTCC gives the amount without direction, so points are +(cash + accrued) or −(cash − accrued): the reading on the 1/8-point grid wins, else the one nearer the tenor's last level. Trades above the $5m cap get a notional only for 5% coupons when exactly one $5m–$100m ($1m step) candidate fits the grid within ±5 points. ISDA standard model, flat hazard, 40% recovery, Treasury par curve of the trade date. Daily median; days without a priced trade carry the previous value.",
     "reference_entity": "Oracle Corporation (senior)",
-    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_29.zip",
+    "latest_file": "SEC_CUMULATIVE_CREDITS_2026_12_30.zip",
     "inferred_trades": 0,
-    "capped_unresolved": 1335,
+    "capped_unresolved": 1336,
     "ambiguous_skipped": 0,
     "outliers_dropped": 13,
     "package_legs_dropped": 56,
@@ -121953,6 +122538,15 @@
       "priced": 0,
       "inferred": 0,
       "observed_on": "2026-12-21"
+     },
+     {
+      "date": "2026-12-30",
+      "spread_bp": 345.1,
+      "points_pct": 9.59,
+      "status": "carried",
+      "priced": 0,
+      "inferred": 0,
+      "observed_on": "2026-12-21"
      }
     ],
     "tenors": {
@@ -123930,6 +124524,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 170,
+       "points_pct": null,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-15"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 170,
        "points_pct": null,
        "status": "carried",
@@ -126152,6 +126755,15 @@
        "priced": 1,
        "inferred": 0,
        "observed_on": "2026-12-29"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 270.2,
+       "points_pct": 3.8,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-29"
       }
      ],
      "3Y": [
@@ -128260,6 +128872,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-03"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 297,
+       "points_pct": 5.24,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-03"
       }
      ],
      "4Y": [
@@ -130290,6 +130911,15 @@
       },
       {
        "date": "2026-12-29",
+       "spread_bp": 335.8,
+       "points_pct": 7.77,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-22"
+      },
+      {
+       "date": "2026-12-30",
        "spread_bp": 335.8,
        "points_pct": 7.77,
        "status": "carried",
@@ -132539,6 +133169,15 @@
        "priced": 0,
        "inferred": 0,
        "observed_on": "2026-12-21"
+      },
+      {
+       "date": "2026-12-30",
+       "spread_bp": 345.1,
+       "points_pct": 9.59,
+       "status": "carried",
+       "priced": 0,
+       "inferred": 0,
+       "observed_on": "2026-12-21"
       }
      ]
     },
@@ -132546,7 +133185,7 @@
      "rule": "Any of 1Y–3Y above 5Y: medians of observed (not carried) values over the last 5 business days, short tenor observed on at least 2 of those days",
      "alert": {
       "active": false,
-      "as_of": "2026-12-29"
+      "as_of": "2026-12-30"
      },
      "periods": [
       {
